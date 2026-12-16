@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Dream School Timetable</title>
+</head>
+<body>
+
+  <h1>My Dream School Timetable</h1>
+  <p>Welcome to my dream school website!</p>
+
+  <hr>
+
+  <h2>Useful Learning Links</h2>
+  <ul>
+    <li><a href="https://www.khanacademy.org">Khan Academy</a></li>
+    <li><a href="https://scratch.mit.edu">MIT Scratch</a></li>
+    <li><a href="https://www.duolingo.com">Duolingo</a></li>
+    <li><a href="https://www.bbc.co.uk/bitesize">BBC Bitesize</a></li>
+  </ul>
+
+  <hr>
+
+  <h2>My Morning Routine</h2>
+  <ol>
+    <li>8:30 AM - Wake up and get dressed (no uniform)</li>
+    <li>8:50 AM - Eat pancakes for breakfast</li>
+    <li>9:15 AM - Ride my bike to school</li>
+    <li>9:30 AM - Hang out with friends before class</li>
+  </ol>
+
+  <hr>
+
+  <h2>Dream School Features</h2>
+  <ul>
+    <li>Nap pods for sleeping during breaks</li>
+    <li>A rooftop garden with beanbags</li>
+    <li>A gaming and robotics room</li>
+    <li>Free pizza and smoothies at lunch</li>
+  </ul>
+
+  <hr>
+
+  <h2>Subject Descriptions</h2>
+  <p><b>Game Design:</b> Making and coding our own video games.</p>
+  <p><b>VR History:</b> Learning about the past using virtual reality headsets.</p>
+  <p><b>Fun Science:</b> Doing cool experiments and building rockets.</p>
+  <p><b>Life Skills:</b> Learning how to cook and manage money.</p>
+
+  <hr>
+
+  <h2>Weekly Timetable</h2>
+  <table border="1">
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>9:45 - 10:45</td>
+      <td>Game Design</td>
+      <td>Fun Science</td>
+      <td>VR History</td>
+      <td>Robotics</td>
+      <td>Life Skills</td>
+    </tr>
+    <tr>
+      <td>10:45 - 11:15</td>
+      <td colspan="5">Morning Break</td>
+    </tr>
+    <tr>
+      <td>11:15 - 12:15</td>
+      <td>Space Science</td>
+      <td>Music</td>
+      <td>Game Design</td>
+      <td>Cooking</td>
+      <td>Fun Science</td>
+    </tr>
+    <tr>
+      <td>12:15 - 1:15</td>
+      <td colspan="5">Lunch Break</td>
+    </tr>
+    <tr>
+      <td>1:15 - 2:15</td>
+      <td>VR History</td>
+      <td>Life Skills</td>
+      <td>Art</td>
+      <td>PE</td>
+      <td>Free Project</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <h2>Favourite Activities</h2>
+  <table border="1">
+    <tr>
+      <th>Activity</th>
+      <th>What We Do</th>
+      <th>When</th>
+    </tr>
+    <tr>
+      <td>Gaming Club</td>
+      <td>Play video games with friends</td>
+      <td>Monday 2:30 PM</td>
+    </tr>
+    <tr>
+      <td>Rock Climbing</td>
+      <td>Climb the indoor climbing wall</td>
+      <td>Tuesday 2:30 PM</td>
+    </tr>
+    <tr>
+      <td>Film Club</td>
+      <td>Make short movies</td>
+      <td>Wednesday 2:30 PM</td>
+    </tr>
+    <tr>
+      <td>Puppy Club</td>
+      <td>Play with dogs and read books</td>
+      <td>Friday 2:30 PM</td>
+    </tr>
+  </table>
+
+</body>
+</html>
